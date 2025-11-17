@@ -1,0 +1,63 @@
+.cabecalho {
+    color: #FFFFFF;
+    background-color: #2f9111;
+    text-align: center;
+    font-size: 25px;
+    padding: 10px 0px 10px 0px;
+    margin: 0px 75px 0px 75px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.pagina_inteira {
+    font-family: "Open Sans", Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 0px 500px 0px 500px;
+    padding: 20px 0px 20px 0px;
+    border-radius: 10px;
+}
+
+.legenda_fonte_imagem {
+    margin: 0px;
+    font-size: 16px;
+}
+
+.imagem_e_legenda {
+    text-align: center;
+    margin: 50px 0px 0px 0px;
+}
+
+.receita_escrita {
+    font-size: 20px;
+    margin: 0px 0px 0px 200px;
+}
+
+.subtitulo {
+    font-weight: bold;
+}
+
+.rodape {
+    text-align: right;
+    background: #2f9111;
+    margin: 20px 0px 0px 0px;
+    color: #ffffff;
+}
+
+.escrita_rodape {
+    margin: 0px 30px 0px 0px;
+}
+
+.tabela, td {
+    text-align: center;
+    border: 1px solid #000000;
+    border-collapse: collapse;
+    width: 40%;
+    margin: 20px auto;
+    font-size: 20px;
+}
+
+.fundo_pagina {
+    background: url("../images/fundo_abacate.jpg") no-repeat center;
+    background-size: cover;
+    margin: 10px 0px 0px 0px;
+}
